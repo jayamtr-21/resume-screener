@@ -1,0 +1,10 @@
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+scikit-learn
+fastapi
+uvicorn
+pdfplumber
+numpy
+pandas
+python-multipart
